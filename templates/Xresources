@@ -1,0 +1,71 @@
+!! Color Scheme: {{ key_name }}
+
+!! black
+URxvt.color0: {{ color0 }}
+URxvt.color8: {{ color8 }}
+!! red
+URxvt.color1: {{ color1 }}
+URxvt.color9: {{ color9 }}
+!! green
+URxvt.color2: {{ color2 }}
+URxvt.color10: {{ color10 }}
+!! yellow
+URxvt.color3: {{ color3 }}
+URxvt.color11: {{ color11 }}
+!! blue
+URxvt.color4: {{ color4 }}
+URxvt.color12: {{ color12 }}
+!! purple
+URxvt.color5: {{ color5 }}
+URxvt.color13: {{ color13 }}
+!! cyan
+URxvt.color6: {{ color6 }}
+URxvt.color14:{{ color14 }}
+!! white
+URxvt.color7: {{ color7 }}
+URxvt.color15: {{ color15 }}
+
+URxvt.background: {{ background }}
+URxvt.background-opacity: {{ background }}
+URxvt.foreground: {{ foreground }}
+
+!! Fonts
+URxvt.font: xft:JetBrainsMono Nerd Font:pixelsize=16
+URxvt.boldFont: xft:JetBrainsMono Nerd Font:pixelsize=16
+URxvt.italicFont: xft:JetBrainsMono Nerd Font:pixelsize=16
+
+!! Scripts
+URxvt.perl-ext: unichr
+URxvt.perl-ext-common: default,matcher,resize-font,keyboard-select,url-select,clipboard
+
+!! Config
+URxvt.colorUL: {{ color4 }}
+URxvt.scrollBar: false
+URxvt.saveLines: 65535
+URxvt.iso14755: false
+URxvt.iso14755_52: false
+Xft*dpi: 96
+Xft*antialias: True
+ft*hinting: Full
+
+!! Keys
+URxvt.keysym.C-minus: resize-font:smaller
+URxvt.keysym.C-plus: resize-font:bigger
+URxvt.keysym.C-equal: resize-font:reset
+URxvt.keysym.C-question: resize-font:show
+URxvt.keysym.KP_Add: +
+URxvt.keysym.KP_Subtract: -
+URxvt.keysym.KP_Multiply: *
+URxvt.keysym.KP_Divide : /
+URxvt.keysym.KP_Decimal : .
+URxvt.keysym.KP_Separator : ,
+URxvt.keysym.KP_1: 1
+URxvt.keysym.KP_2: 2
+URxvt.keysym.KP_3: 3
+URxvt.keysym.KP_4: 4
+URxvt.keysym.KP_5: 5
+URxvt.keysym.KP_6: 6
+URxvt.keysym.KP_7: 7
+URxvt.keysym.KP_8: 8
+URxvt.keysym.KP_9: 9
+URxvt.keysym.KP_0: 0

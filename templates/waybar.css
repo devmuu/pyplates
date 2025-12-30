@@ -1,0 +1,22 @@
+/* {{ key_name }} Theme */
+
+@define-color background {{ background }}; /* background */
+@define-color foreground {{ foreground }}; /* foreground */
+@define-color current_line {{ current_line }}; /* current_line */
+@define-color comment {{ comment }}; /* comment */
+@define-color color0 {{ color0 }}; /* black */
+@define-color color1 {{ color1 }}; /* red */
+@define-color color2 {{ color2 }}; /* green */
+@define-color color3 {{ color3 }}; /* yellow */
+@define-color color4 {{ color4 }}; /* blue */
+@define-color color5 {{ color5 }}; /* magenta */
+@define-color color6 {{ color6 }}; /* cyan */
+@define-color color7 {{ color7 }}; /* white */
+@define-color color8 {{ color8 }}; /* black bright */
+@define-color color9 {{ color9 }}; /* red bright */
+@define-color color10 {{ color10 }}; /* green bright */
+@define-color color11 {{ color11 }}; /* yellow bright */
+@define-color color12 {{ color12 }}; /* blue bright */
+@define-color color13 {{ color13 }}; /* magenta bright */
+@define-color color14 {{ color14 }}; /* cyan bright */
+@define-color color15 {{ color15 }}; /* white bright */

@@ -1,0 +1,66 @@
+color-link default "{{ foreground }},{{ background }}"
+
+color-link color-column "{{ current_line }}"
+color-link comment "italic {{ comment }}"
+color-link line-number "{{ comment }},{{ background }}"
+color-link current-line-number "{{ color12 }}"
+color-link cursor-line "{{ current_line }}"
+
+color-link constant "{{ color12 }}"
+color-link constant.bool "bold {{ color11 }}"
+color-link constant.number "{{ color12 }}"
+color-link constant.specialChar "{{ color3 }}"
+color-link constant.string "{{ color6 }}"
+color-link constant.string.url "{{ color14 }}"
+
+color-link diff-added "{{ color2 }}"
+color-link diff-deleted "{{ color1 }}"
+color-link diff-modified "{{ color11 }}"
+
+color-link divider "{{ current_line }}"
+
+color-link error "bold {{ color1 }}"
+color-link error-message "italic  {{ color1 }}"
+
+color-link gutter-error "{{ color1 }}"
+color-link gutter-warning "{{ color11 }}"
+
+color-link identifier "{{ color4 }}"
+color-link identifier.class "{{ color4 }}"
+color-link identifier.macro "{{ background }}"
+color-link identifier.var "{{ color2 }}"
+
+color-link ignore "{{ color3 }}"
+
+color-link indent-char "{{ comment }}"
+
+color-link preproc "{{ color3 }}"
+color-link preproc.shebang "comment"
+
+color-link scrollbar "{{ current_line }}"
+
+color-link selection  "italic bold {{ foreground }},{{ current_line }}"
+
+color-link special "{{ color2 }}"
+
+color-link statement "{{ color3 }}"
+
+color-link symbol "{{ color6 }}"
+color-link symbol.brackets "{{ color13 }}"
+color-link symbol.operator "{{ color11 }}"
+color-link symbol.tag "{{ color12 }}"
+
+color-link tabbar "bold {{ foreground }},{{ current_line }}"
+color-link statusline "{{ foreground }},{{ current_line }}"
+color-link message "{{ color7 }}"
+
+color-link todo "bold {{ color12 }}"
+
+color-link type "italic {{ color6 }}"
+color-link type.bright "bold {{ color6 }}"
+color-link type.extended "italic bold {{ color6 }}"
+color-link type.keyword "{{ color13 }}"
+color-link type.keyword.class "italic {{ color13 }}"
+color-link type.keyword.macro "{{ color13 }}"
+
+color-link underlined "{{ color12 }}"
